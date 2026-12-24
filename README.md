@@ -4,11 +4,21 @@
 
 <p align="center">
   <a href="https://github.com/TimmyPan29">
-    <img
-      width="100%"
-      alt="TimmyPan29's GitHub contribution trend"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=TimmyPan29&custom_title=TimmyPan29%27s%20Contribution%20Graph&bg_color=0d1117&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&area_color=38bdf8&hide_border=true&radius=8"
-    />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/TimmyPan29/TimmyPan29/output/github-activity-graph-dark.svg"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/TimmyPan29/TimmyPan29/output/github-activity-graph-light.svg"
+      />
+      <img
+        width="100%"
+        alt="TimmyPan29's GitHub contribution trend"
+        src="https://raw.githubusercontent.com/TimmyPan29/TimmyPan29/output/github-activity-graph-dark.svg"
+      />
+    </picture>
   </a>
 </p>
 

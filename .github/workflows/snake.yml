@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile visuals
 
 on:
   schedule:
@@ -21,6 +21,9 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate light and dark snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -28,6 +31,13 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Generate light and dark activity graph SVGs
+        run: python3 scripts/generate_activity_graph.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          OUTPUT_DIR: dist
 
       - name: Publish SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v5.0.0

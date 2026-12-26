@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="TimmyPan29's Contribution Graph">
+  <defs>
+    <linearGradient id="areaGrad-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="360" rx="8" ry="8" fill="#0d1117" />
+  <text x="500.0" y="36" text-anchor="middle" fill="#7dd3fc" font-size="20" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">TimmyPan29's Contribution Graph</text>
+  <text x="500.0" y="58" text-anchor="middle" fill="#8b949e" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">Last 31 days (2026-11-26 – 2026-12-26) · 1 contributions</text>
+  <text x="20" y="189.0" text-anchor="middle" fill="#8b949e" font-size="12" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" transform="rotate(-90 20 189.0)">Contributions</text>
+  <line x1="72" y1="296.00" x2="964" y2="296.00" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="58" y="300.00" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">0</text>
+  <line x1="72" y1="242.50" x2="964" y2="242.50" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="58" y="246.50" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">1</text>
+  <line x1="72" y1="189.00" x2="964" y2="189.00" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="58" y="193.00" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">2</text>
+  <line x1="72" y1="135.50" x2="964" y2="135.50" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="58" y="139.50" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">3</text>
+  <line x1="72" y1="82.00" x2="964" y2="82.00" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4" />
+  <text x="58" y="86.00" text-anchor="end" fill="#8b949e" font-size="12" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">4</text>
+  <text x="72.00" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">11/26</text>
+  <text x="161.20" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">11/29</text>
+  <text x="250.40" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">12/02</text>
+  <text x="339.60" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">12/05</text>
+  <text x="428.80" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">12/08</text>
+  <text x="518.00" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">12/11</text>
+  <text x="607.20" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">12/14</text>
+  <text x="696.40" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">12/17</text>
+  <text x="785.60" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">12/20</text>
+  <text x="874.80" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">12/23</text>
+  <text x="964.00" y="320" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">12/26</text>
+  <path d="M 72.00 296.00 C 76.96 296.00, 91.82 296.00, 101.73 296.00 C 111.64 296.00, 121.56 296.00, 131.47 296.00 C 141.38 296.00, 151.29 296.00, 161.20 296.00 C 171.11 296.00, 181.02 296.00, 190.93 296.00 C 200.84 296.00, 210.76 296.00, 220.67 296.00 C 230.58 296.00, 240.49 296.00, 250.40 296.00 C 260.31 296.00, 270.22 296.00, 280.13 296.00 C 290.04 296.00, 299.96 296.00, 309.87 296.00 C 319.78 296.00, 329.69 296.00, 339.60 296.00 C 349.51 296.00, 359.42 296.00, 369.33 296.00 C 379.24 296.00, 389.16 296.00, 399.07 296.00 C 408.98 296.00, 418.89 296.00, 428.80 296.00 C 438.71 296.00, 448.62 296.00, 458.53 296.00 C 468.44 296.00, 478.36 296.00, 488.27 296.00 C 498.18 296.00, 508.09 296.00, 518.00 296.00 C 527.91 296.00, 537.82 296.00, 547.73 296.00 C 557.64 296.00, 567.56 296.00, 577.47 296.00 C 587.38 296.00, 597.29 296.00, 607.20 296.00 C 617.11 296.00, 627.02 296.00, 636.93 296.00 C 646.84 296.00, 656.76 296.00, 666.67 296.00 C 676.58 296.00, 686.49 296.00, 696.40 296.00 C 706.31 296.00, 716.22 296.00, 726.13 296.00 C 736.04 296.00, 745.96 296.00, 755.87 296.00 C 765.78 296.00, 775.69 296.00, 785.60 296.00 C 795.51 296.00, 805.42 296.00, 815.33 296.00 C 825.24 296.00, 835.16 296.00, 845.07 296.00 C 854.98 296.00, 864.89 296.00, 874.80 296.00 C 884.71 296.00, 894.62 296.00, 904.53 296.00 C 914.44 287.08, 924.36 242.50, 934.27 242.50 C 944.18 242.50, 959.04 287.08, 964.00 296.00 L 964.00 296.00 L 72.00 296.00 Z" fill="url(#areaGrad-dark)" />
+  <path d="M 72.00 296.00 C 76.96 296.00, 91.82 296.00, 101.73 296.00 C 111.64 296.00, 121.56 296.00, 131.47 296.00 C 141.38 296.00, 151.29 296.00, 161.20 296.00 C 171.11 296.00, 181.02 296.00, 190.93 296.00 C 200.84 296.00, 210.76 296.00, 220.67 296.00 C 230.58 296.00, 240.49 296.00, 250.40 296.00 C 260.31 296.00, 270.22 296.00, 280.13 296.00 C 290.04 296.00, 299.96 296.00, 309.87 296.00 C 319.78 296.00, 329.69 296.00, 339.60 296.00 C 349.51 296.00, 359.42 296.00, 369.33 296.00 C 379.24 296.00, 389.16 296.00, 399.07 296.00 C 408.98 296.00, 418.89 296.00, 428.80 296.00 C 438.71 296.00, 448.62 296.00, 458.53 296.00 C 468.44 296.00, 478.36 296.00, 488.27 296.00 C 498.18 296.00, 508.09 296.00, 518.00 296.00 C 527.91 296.00, 537.82 296.00, 547.73 296.00 C 557.64 296.00, 567.56 296.00, 577.47 296.00 C 587.38 296.00, 597.29 296.00, 607.20 296.00 C 617.11 296.00, 627.02 296.00, 636.93 296.00 C 646.84 296.00, 656.76 296.00, 666.67 296.00 C 676.58 296.00, 686.49 296.00, 696.40 296.00 C 706.31 296.00, 716.22 296.00, 726.13 296.00 C 736.04 296.00, 745.96 296.00, 755.87 296.00 C 765.78 296.00, 775.69 296.00, 785.60 296.00 C 795.51 296.00, 805.42 296.00, 815.33 296.00 C 825.24 296.00, 835.16 296.00, 845.07 296.00 C 854.98 296.00, 864.89 296.00, 874.80 296.00 C 884.71 296.00, 894.62 296.00, 904.53 296.00 C 914.44 287.08, 924.36 242.50, 934.27 242.50 C 944.18 242.50, 959.04 287.08, 964.00 296.00" fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="72.00" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-11-26: 0 contributions</title></circle>
+  <circle cx="101.73" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-11-27: 0 contributions</title></circle>
+  <circle cx="131.47" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-11-28: 0 contributions</title></circle>
+  <circle cx="161.20" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-11-29: 0 contributions</title></circle>
+  <circle cx="190.93" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-11-30: 0 contributions</title></circle>
+  <circle cx="220.67" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-01: 0 contributions</title></circle>
+  <circle cx="250.40" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-02: 0 contributions</title></circle>
+  <circle cx="280.13" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-03: 0 contributions</title></circle>
+  <circle cx="309.87" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-04: 0 contributions</title></circle>
+  <circle cx="339.60" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-05: 0 contributions</title></circle>
+  <circle cx="369.33" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-06: 0 contributions</title></circle>
+  <circle cx="399.07" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-07: 0 contributions</title></circle>
+  <circle cx="428.80" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-08: 0 contributions</title></circle>
+  <circle cx="458.53" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-09: 0 contributions</title></circle>
+  <circle cx="488.27" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-10: 0 contributions</title></circle>
+  <circle cx="518.00" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-11: 0 contributions</title></circle>
+  <circle cx="547.73" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-12: 0 contributions</title></circle>
+  <circle cx="577.47" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-13: 0 contributions</title></circle>
+  <circle cx="607.20" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-14: 0 contributions</title></circle>
+  <circle cx="636.93" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-15: 0 contributions</title></circle>
+  <circle cx="666.67" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-16: 0 contributions</title></circle>
+  <circle cx="696.40" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-17: 0 contributions</title></circle>
+  <circle cx="726.13" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-18: 0 contributions</title></circle>
+  <circle cx="755.87" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-19: 0 contributions</title></circle>
+  <circle cx="785.60" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-20: 0 contributions</title></circle>
+  <circle cx="815.33" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-21: 0 contributions</title></circle>
+  <circle cx="845.07" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-22: 0 contributions</title></circle>
+  <circle cx="874.80" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-23: 0 contributions</title></circle>
+  <circle cx="904.53" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-24: 0 contributions</title></circle>
+  <circle cx="934.27" cy="242.50" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-25: 1 contributions</title></circle>
+  <circle cx="964.00" cy="296.00" r="4" fill="#ffffff" stroke="#7dd3fc" stroke-width="2"><title>2026-12-26: 0 contributions</title></circle>
+</svg>
